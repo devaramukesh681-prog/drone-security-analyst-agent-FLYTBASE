@@ -1,0 +1,2 @@
+# No third-party runtime dependencies.
+# reportlab is optional and used only to render the PDF report.
